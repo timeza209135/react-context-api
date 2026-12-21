@@ -16,7 +16,7 @@
 }
 
 body {
-  font-family: kanit;
+  font-family: "Kanit", sans-serif;
   padding: 50px;
   background-color: var(--muted-color-100);
 }
@@ -41,16 +41,54 @@ body {
   align-items: center;
 }
 
+.app-wrapper .app-header-container h2 {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.view-product-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
 .view-product-container {
   border: 5px solid var(--secondary-color);
-  padding: 30px;
+  padding: 24px 30px;
   background: var(--highlight-color);
-  margin: 30px 0;
+  margin: 28px 0;
+}
+
+.view-product-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.view-product-container p {
+  font-size: 18px;
+}
+
+.product-promotion-box h2 {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.product-promotion-box button,
+.back-home-button {
+  width: 256px;
+  font-size: 28px;
+  padding: 12px 28px;
+  border-width: 0;
+  white-space: nowrap;
 }
 
 .product {
   display: flex;
   position: relative;
+  width: min(820px, 100%);
   background-color: var(--highlight-color);
   padding: 20px;
   border-radius: 15px;
@@ -60,6 +98,41 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  flex: 1;
+  min-width: 0;
+}
+
+.product .product-detail h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.product .product-detail h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.product .product-detail p {
+  color: #8aa0a0;
+  font-size: 16px;
+  max-width: 460px;
+}
+
+@media (max-width: 800px) {
+  body {
+    padding: 24px;
+  }
+
+  .product {
+    flex-direction: column;
+  }
+
+  .product .product-preview {
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
 }
 
 .product .product-detail .product-actions {
@@ -135,9 +208,11 @@ body {
   justify-content: center;
   align-items: center;
   font-size: 20px;
-  width: 150px;
-  height: 50px;
+  width: 140px;
+  height: 48px;
+  padding: 8px 24px;
   margin-right: 10px;
+  border-width: 0;
 }
 
 /* form styles */
@@ -209,6 +284,7 @@ button {
   padding: 20px;
   width: 256px;
   color: white;
+  font-family: inherit;
   font-size: 30px;
   outline: none;
   border: 5px solid var(--secondary-color);
